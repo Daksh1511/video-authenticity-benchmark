@@ -1,0 +1,13 @@
+private/
+Private reports/
+*.pdf
+*.pt
+*.pth
+*.parquet
+*.pkl
+*.mp4
+*.zip
+.env*
+__pycache__/
+.DS_Store
+.venv/
